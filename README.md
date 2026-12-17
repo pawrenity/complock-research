@@ -1,5 +1,8 @@
 ## Complock "Research"
 
+### THIS REPO IS BASED ON THE OLDER CLOSED SOURCE V3
+### V4 IS OPEN SOURCE
+
 Complock is a deadlock third party app designed to install and update performance related mods for deadlock (duh). It can locate the game automatically through steam, download mod packages from `deadlockconfig.com` and update the game's configuration files. There is no evidence to suggest it is malicious in any way. 
 
 ## Decompilation
