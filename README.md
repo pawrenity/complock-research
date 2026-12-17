@@ -19,3 +19,17 @@ What it shows:
 Why care?
 
 It does nothing man. This shit is safe 
+
+## Funny Things
+
+This is like 1000% vibecoded its fucking hilarious
+
+some silly examples:
+
+- [`Web.cs#L82-L87`](decompilation/CompLock/Web.cs#L82-L87) - The installer scrapes pack data DIRECTLY FROM THE SITES HTML instead of being served over API (????)
+
+- [Managers.cs:184-189](decompilation/CompLock/Managers.cs#L184-189) - The installer directly writes to Grimoire's database file and labels itself as non NSFW 
+
+- [Steam.cs:355](decompilation/CompLock/Steam.cs#L355) - If it can't check if the game is running or not, it decides it is.
+
+there are countless fucking examples of this shit its geniunely so gemmy....
